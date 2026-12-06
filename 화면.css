@@ -58,7 +58,7 @@ main > section > h2::before,main > section > h2::after{width:20px;height:20px;bo
 
 /* 표지 문구와 벚꽃 가지 */
 .hero{z-index:1}.hero-text{transform:translateY(48px)}.intro{padding-top:88px}
-.intro .blossom{width:min(280px, 90%);height:auto;aspect-ratio:1792 / 592;margin:15px auto 18px;background-image:url("자료/벚꽃-가지.png");background-size:contain;background-position:center;transform:none}
+.intro .blossom{width:min(168px, 54%);height:auto;aspect-ratio:1792 / 592;margin:15px auto 18px;background-image:url("자료/벚꽃-가지.png");background-size:contain;background-position:center;transform:none}
 /* 지하철 경로 안내 */
 .route{position:relative}
 .route-header{position:absolute;top:18px;right:18px;height:48px;display:flex;align-items:center;z-index:1}
