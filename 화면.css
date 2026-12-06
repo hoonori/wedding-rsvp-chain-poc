@@ -35,3 +35,12 @@
 .intro .blossom{font-size:26px;color:#e8a8b9}
 .family{font-size:18px}
 #rsvp-progress{min-height:1.8em;font-size:14px;color:#75665e}
+
+/* 초대장 글자와 강조 */
+.hero-text{padding-bottom:8px}
+.hero h1{font-weight:700}
+.pink-highlight{background:linear-gradient(transparent 54%,#f6dbe3 54%);color:inherit;padding:0 .04em}
+.family{font-size:21px;font-weight:700}
+.jump a{background:#8b7867;border-color:#8b7867;color:#fff;font-weight:700}
+main > section > h2{font-size:27px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:12px}
+main > section > h2::before,main > section > h2::after{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:#8b7867}
