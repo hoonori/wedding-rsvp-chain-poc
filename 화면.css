@@ -73,3 +73,6 @@ main > section > h2::before,main > section > h2::after{width:20px;height:20px;bo
 
 /* 길찾기와 펼치기 버튼의 실제 상자 크기까지 동일하게 */
 .route .route-map-link,.route-details summary::after{box-sizing:border-box;width:70px;height:32px;min-height:32px;padding:0;border:1px solid #d9c9ba;border-radius:6px;background:#fff;color:#6f584a;font:600 12px/1.2 var(--font);display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap}
+
+/* 이름 사이의 수채화 하트 */
+.hero h1{display:flex;align-items:center;justify-content:center;gap:.3em;white-space:nowrap}.names-heart{width:.85em;height:.75em;object-fit:cover;object-position:top;mix-blend-mode:multiply;flex:none}
