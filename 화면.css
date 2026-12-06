@@ -29,3 +29,9 @@
 /* 접힌 상태에서는 한 줄을 말줄임으로 표시합니다. */
 .card:not(.active) .caption-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card .caption{transition-duration:.22s,.22s,.22s}
+
+/* 표지와 초대 글 */
+.hero:after{background:linear-gradient(to bottom,rgba(251,250,247,0) 38%,rgba(251,250,247,.06) 56%,rgba(251,250,247,.70) 83%,#fbfaf7 100%)}
+.intro .blossom{font-size:26px;color:#e8a8b9}
+.family{font-size:18px}
+#rsvp-progress{min-height:1.8em;font-size:14px;color:#75665e}
