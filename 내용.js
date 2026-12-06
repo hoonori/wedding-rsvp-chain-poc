@@ -1,6 +1,6 @@
 window.청첩장내용 = {
   "참석서버": "https://script.google.com/macros/s/AKfycby8gQJVL1z-j9md-Ax5s-eLD5fP6rWQKwogSRYxKHDvUMcw6alSBM_35pqNg0r8kW8rUg/exec",
-  "제목": "김지훈과 정윤진의 결혼식에 초대합니다",
+  "제목": "김지훈 ♥ 정윤진 결혼합니다",
   "이름": "김지훈 · 정윤진",
   "예식날짜": "2027-04-11",
   "날짜": "2027년 4월 11일 일요일 오후 1시",
