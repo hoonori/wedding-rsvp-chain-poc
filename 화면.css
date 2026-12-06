@@ -44,3 +44,6 @@
 .jump a{background:#8b7867;border-color:#8b7867;color:#fff;font-weight:700}
 main > section > h2{font-size:27px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:12px}
 main > section > h2::before,main > section > h2::after{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:#8b7867}
+
+/* 참석 여부 버튼을 가리키는 그림 */
+.rsvp-illustration{display:block;width:min(100%,360px);height:auto;margin:24px auto 14px;border-radius:14px}
